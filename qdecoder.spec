@@ -5,11 +5,11 @@
 Summary:	CGI library for C/C++ language
 Name:		qdecoder
 Version:	12.1.0
-Release:	1
+Release:	2
 Epoch:		11
 License:	BSD
 Group:		Development/C
-Url:		https://www.qdecoder.org
+Url:		https://qdecoder.org:443/
 Source0:	https://github.com/wolkykim/qdecoder/archive/%{name}-%{version}.tar.gz
 Source10:	%{name}.rpmlintrc
 
